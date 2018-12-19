@@ -1,4 +1,4 @@
-Hi, Takuma. We need your approval to set up an additional environment for testing purposes on HP project to reduce the delivery time. 
+Hi, Sir. We need your approval to set up an additional environment for testing purposes on HP project to reduce the delivery time. 
 
 Let me explain this need. According to statistics, about 75% of delivery time feature is spending after development finished. https://drive.google.com/file/d/1AeYEqWceATE8gvdd0JANsGVmPf58dyC2/view
 
