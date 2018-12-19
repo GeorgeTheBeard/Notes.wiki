@@ -17,7 +17,7 @@ What we are planning to work on:
 
 However the problem of the process is in features that are waiting too long on staging environment. To handle this situation we want to create an additional environment for testing. After the development and before staging features should be tested on this new environment. By using this workflow new functionality will arrive on staging in much better quality and an idle time will be reduced significantly.
 
-This solution was discussed and supported by a process improvements work group (Ksenia, Dinara, Maria, Artur, Yana) and Vlad.
-According to Vlad's calculations Testing environment will cost us about 50% of existing staging. 
+This solution was discussed and supported by a process improvements work group and devlead.
+According to his calculations Testing environment will cost us about 50% of existing staging. 
 
 So can you please approve additional environment? Feel free to share with me any questions or concerns. 
